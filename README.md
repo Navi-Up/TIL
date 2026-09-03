@@ -10,7 +10,8 @@ TIL/
 │  ├─ README.md      # SQL 기록 규칙 & 글 목록
 │  ├─ TEMPLATE.md    # 새 글 작성 템플릿
 │  └─ entries/       # 날짜별 기록 (YYYY-MM-DD-주제.md)
-└─ llm/              # sql/과 같은 구성
+├─ llm/              # sql/과 같은 구성
+└─ python/           # sql/과 같은 구성
 ```
 
 새 주제가 생기면 루트에 `주제명/` 폴더를 하나 추가하고, 위와 같은 구성(README.md, TEMPLATE.md, entries/)을 그대로 따릅니다.
@@ -23,6 +24,7 @@ TIL/
 |------|------|:---:|:---:|
 | SQL | [sql/](./sql/) | 6 | 2026-09-29 |
 | LLM | [llm/](./llm/) | 8 | 2026-10-12 |
+| Python | [python/](./python/) | 1 | 2026-09-03 |
 
 각 주제 폴더의 README에 그 주제만의 기록 규칙과 전체 글 목록이 있습니다.
 
