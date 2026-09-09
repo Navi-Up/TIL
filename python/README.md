@@ -16,6 +16,7 @@
 
 | 날짜 | 주제 | 링크 |
 |------|------|------|
+| 2026-09-09 | 모듈 파일 만들어 불러오기(import·import as·모듈 상수·__name__·__main__) | [entries/2026-09-09-모듈만들기와name.md](./entries/2026-09-09-모듈만들기와name.md) |
 | 2026-09-08 | 튜플·람다와 표준 모듈(튜플 언패킹·enumerate·lambda·map/filter·datetime·os/sys/random) | [entries/2026-09-08-튜플람다와표준모듈.md](./entries/2026-09-08-튜플람다와표준모듈.md) |
 | 2026-09-07 | 딕셔너리 리스트를 함수로 처리하는 종합 실습(함수 분리·return·while 메뉴·EOFError·import) | [entries/2026-09-07-함수로데이터다루기종합실습.md](./entries/2026-09-07-함수로데이터다루기종합실습.md) |
 | 2026-09-04 | 문자열·리스트·딕셔너리 메서드와 함수 매개변수(split/join·sorted vs sort·dict.get·컴프리헨션·기본값 매개변수·*args) | [entries/2026-09-04-문자열리스트딕셔너리와함수.md](./entries/2026-09-04-문자열리스트딕셔너리와함수.md) |
