@@ -24,3 +24,4 @@ LLM 기반 서비스 개발(LangChain, 메모리, OutputParser, RAG 등)을 공�
 | 2026-10-06 | Gradio로 챗봇 웹 UI 만들기(Interface·ChatInterface·Blocks·메모리 체인 결합) | [entries/2026-10-06-Gradio챗봇UI.md](./entries/2026-10-06-Gradio챗봇UI.md) |
 | 2026-10-02 | 메모리와 대화 맥락(RunnableWithMessageHistory·session_id·trim_messages) | [entries/2026-10-02-메모리와대화맥락.md](./entries/2026-10-02-메모리와대화맥락.md) |
 | 2026-10-01 | LangChain 기초(ChatPromptTemplate·LCEL 체인)와 페르소나 챗봇 | [entries/2026-10-01-LangChain기초-페르소나챗봇.md](./entries/2026-10-01-LangChain기초-페르소나챗봇.md) |
+| 2026-09-10 | Few-shot과 CoT 프롬프팅(Zero/One/Few-shot 비교·유형 라벨·CoT 4단계 부서 배정·하이브리드 라우팅) | [entries/2026-09-10-FewShot과CoT프롬프팅.md](./entries/2026-09-10-FewShot과CoT프롬프팅.md) |
