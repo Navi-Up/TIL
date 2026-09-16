@@ -3,16 +3,128 @@
 ## 오늘 배운 것
 
 - **기본 질의문**: SELECT, FROM, WHERE, ORDER BY 등 조회 쿼리의 기본 구조
-- **연산자**: 비교 연산자, 논리 연산자(AND/OR/NOT), BETWEEN, IN, LIKE, IS NULL
-- **단일행 함수**: 문자 함수(UPPER/LOWER/SUBSTR 등), 숫자 함수(ROUND/TRUNC 등), 날짜 함수(SYSDATE, TO_CHAR 등), NULL 처리 함수(NVL 등) — 행마다 하나의 결과를 반환
-- **집계 함수**: COUNT, SUM, AVG, MAX, MIN — 여러 행을 하나의 결과로 요약, GROUP BY/HAVING과 함께 쓰임
+- **연산자**: 비교 연산자, 논리 연산자(AND/OR/NOT), BETWEEN, IN, LIKE, IS NULL, DISTINCT
+- **단일행 함수**: 문자 함수(CONCAT/LEFT/RIGHT/REPEAT/CHAR_LENGTH 등), 숫자 함수(TRUNCATE 등), 날짜 함수(QUARTER/MONTHNAME/WEEKDAY/DATEDIFF/ADDDATE 등), CASE/IF를 이용한 조건 분기
+- **집계 함수**: 이번 실습에는 직접 나오지 않았지만 GROUP BY/HAVING과 함께 다음 학습에서 이어서 정리 예정
 
-## 실습
+## 실습 — "온라인서점" PBL 워크북
 
-"온라인서점"을 주제로 한 PBL 실습 워크북 2종으로 연습:
+### Day1. 기본 질의문 / 연산자 (SQL_PBL_온라인서점_실습워크북)
 
-- SQL_PBL_온라인서점_실습워크북 — 기본 질의문/연산자 파트
-- SQL_함수_PBL_온라인서점_실습워크북_Day2 — 단일행 함수/집계 함수 파트
+0. 사용자 계정 생성 및 권한 부여
+
+```sql
+CREATE USER 'bookuser'@'localhost' IDENTIFIED BY '1234';
+GRANT ALL PRIVILEGES ON bookstore.* TO 'bookuser'@'localhost';
+FLUSH PRIVILEGES;
+```
+
+| 문제 | 제목 | 핵심 요구사항 |
+|------|------|------|
+| 1 | 전체 조회 | 모든 컬럼과 행 조회 |
+| 2 | 별명(Alias) | 도서명/저자/정가를 한글 별명으로 |
+| 3 | 산술 연산 | 할인가 계산하여 조회 |
+| 4 | WHERE 비교 | 정가 20,000원 이상 도서 |
+| 5 | WHERE 필터 | 'IT' 분야 도서만 |
+| 6 | WHERE 부정 | '비즈니스북스' 제외 |
+| 7 | ORDER BY | 재고 10권 미만, 오름차순 정렬 |
+| 8 | ORDER BY 컬럼번호 | 에세이, 내림차순 |
+| 9 | DISTINCT | 분야 중복 제거, 가나다순 |
+| 10 | 종합 | 재고≥5 AND 할인가≤15,000 |
+
+> 1~10번은 워크북에 문제/힌트만 있고 실제로 작성한 답 쿼리는 문서에 남아있지 않음. 실제 답 쿼리가 있으면 추가할 것.
+
+### Day2. 함수 — 단일행 함수 (SQL_함수_PBL_온라인서점_실습워크북_Day2)
+
+1. 도서명 미리보기(Preview) 만들기 — 도서명 앞 6글자 + "..."
+
+```sql
+SELECT CONCAT(LEFT(title, 6), '...') as 미리보기 FROM book;
+```
+
+2. 도서코드 표기 형식 바꾸기 — 'BK001' → 'BK-001'
+
+```sql
+SELECT CONCAT(LEFT(book_id, 2), '-', RIGHT(book_id, 3)) as 도서코드_신규 FROM book;
+```
+
+3. 저자명 마스킹(개인정보 보호) — 앞 1글자만 노출, 나머지 '*'
+
+```sql
+SELECT CONCAT(LEFT(author, 1), REPEAT('*', CHAR_LENGTH(author) - 1)) as 저자_마스킹 FROM book;
+```
+
+4. 실판매가 100원 단위로 절사
+
+```sql
+SELECT title as 도서명, price as 정가, (price * (1 - discount_rate / 100)) as 할인가,
+       TRUNCATE((price * (1 - discount_rate / 100)), -2) as 실판매가
+FROM book;
+```
+
+5. CASE문으로 재고 등급 분류 — 5 미만 '품절임박', 30 이상 '충분', 그 외 '보통'
+
+```sql
+SELECT title as 도서명, stock as 재고수량,
+       CASE WHEN stock < 5 THEN '품절임박'
+            WHEN stock >= 30 THEN '충분'
+            ELSE '보통' END as 재고등급
+FROM book ORDER BY stock;
+```
+
+6. CASE문으로 가격대 등급 나누기 — 15,000 미만 '저가', 25,000 이하 '중가', 그 외 '고가'
+
+```sql
+SELECT category as 분야, title as 도서명, price as 정가,
+       CASE WHEN price < 15000 THEN '저가'
+            WHEN price <= 25000 THEN '중가'
+            ELSE '고가' END as 가격대
+FROM book ORDER BY category ASC, price DESC;
+```
+
+7. 출간일로 분기·요일 정보 뽑아내기
+
+```sql
+SELECT title as 도서명, pub_date as 출간일,
+       QUARTER(pub_date) as '출간 분기',
+       MONTHNAME(pub_date) as 출간월,
+       CASE WHEN WEEKDAY(pub_date) = 0 THEN '월요일'
+            WHEN WEEKDAY(pub_date) = 1 THEN '화요일'
+            WHEN WEEKDAY(pub_date) = 2 THEN '수요일'
+            WHEN WEEKDAY(pub_date) = 3 THEN '목요일'
+            WHEN WEEKDAY(pub_date) = 4 THEN '금요일'
+            WHEN WEEKDAY(pub_date) = 5 THEN '토요일'
+            ELSE '일요일' END as 출간요일
+FROM book;
+```
+
+8. 출간 후 경과일수로 장기 재고 찾기 — 경과일수 1000일 이상
+
+```sql
+SELECT title as 도서명, pub_date as 출간일, DATEDIFF(NOW(), pub_date) as 경과일수
+FROM book
+WHERE DATEDIFF(NOW(), pub_date) >= 1000
+ORDER BY 경과일수 DESC;
+```
+
+9. 출간 1000일 기념일 계산하기
+
+```sql
+SELECT title as 도서명, pub_date as 출간일, ADDDATE(pub_date, 1000) as 출간1000일_기념일
+FROM book ORDER BY pub_date;
+```
+
+10. [종합] 배송 지연 주문 찾아내기 — 지연일수 3일 이상이면 '지연' 표시
+
+```sql
+SELECT order_id as 주문번호, book_id as 도서코드, customer_name as 고객명,
+       request_date as 요청일, ship_date as 발송일,
+       DATEDIFF(ship_date, request_date) as 지연일수,
+       IF(DATEDIFF(ship_date, request_date) >= 3, '지연', '정상') as 배송상태
+FROM book_order
+WHERE DATEDIFF(ship_date, request_date) >= 3
+ORDER BY 지연일수 DESC;
+```
 
 ## 막혔던 점 & 해결
 
