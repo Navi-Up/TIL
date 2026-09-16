@@ -15,3 +15,4 @@ SQL을 공부하면서 배운 내용을 날짜별로 기록하는 저장소입�
 
 | 날짜 | 주제 | 링크 |
 |------|------|------|
+| 2026-09-16 | 기본 질의문, 연산자, 함수(단일행/집계) | [entries/2026-09-16-sql-basic-operators-functions.md](./entries/2026-09-16-sql-basic-operators-functions.md) |
