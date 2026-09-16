@@ -5,7 +5,7 @@
 - **기본 질의문**: SELECT, FROM, WHERE, ORDER BY 등 조회 쿼리의 기본 구조
 - **연산자**: 비교 연산자, 논리 연산자(AND/OR/NOT), BETWEEN, IN, LIKE, IS NULL, DISTINCT
 - **단일행 함수**: 문자 함수(CONCAT/LEFT/RIGHT/REPEAT/CHAR_LENGTH 등), 숫자 함수(TRUNCATE 등), 날짜 함수(QUARTER/MONTHNAME/WEEKDAY/DATEDIFF/ADDDATE 등), CASE/IF를 이용한 조건 분기
-- **집계 함수**: 이번 실습에는 직접 나오지 않았지만 GROUP BY/HAVING과 함께 다음 학습에서 이어서 정리 예정
+- **집계 함수 / GROUP BY / ROLLUP**: COUNT, SUM, AVG + GROUP BY, `WITH ROLLUP`으로 소계·전체합계를 한 번에 조회하는 방법
 
 ## 실습 — "온라인서점" PBL 워크북
 
@@ -126,6 +126,49 @@ WHERE DATEDIFF(ship_date, request_date) >= 3
 ORDER BY 지연일수 DESC;
 ```
 
+### Day3. GROUP BY / ROLLUP / 집계함수 (주문·제품·고객 테이블)
+
+**주문 테이블 스키마**: 주문번호 char(5) PK, 고객번호 char(5), 사원번호 char(3), 주문일 date, 요청일 date, 발송일 date
+
+3. [종합] (주문년도, 분기)별 주문건수 + 주문년도별 소계 + 전체합계를 한번에 조회
+
+```sql
+SELECT YEAR(주문일) AS 주문년도, QUARTER(주문일) AS 분기, COUNT(*) AS 주문건수
+FROM 주문
+GROUP BY 주문년도, 분기 WITH ROLLUP;
+```
+
+> `WITH ROLLUP`을 붙이면 그룹핑 레벨마다(연+분기 → 연도별 소계 → 전체합계) NULL로 표시된 요약 행이 자동으로 추가됨.
+
+4. 요청일보다 발송이 늦어진 주문내역을 월별로 집계, 주문월 순 정렬
+
+```sql
+SELECT MONTH(주문일) AS 주문월, COUNT(*) AS 주문건수
+FROM 주문
+WHERE 발송일 > 요청일
+GROUP BY 주문월
+ORDER BY 주문월;
+```
+
+5. '아이스크림' 제품들의 제품명별 재고합 *(제품/재고량/분류 컬럼명은 워크북 캡처만으로 추정 — 실제 스키마와 다르면 수정 필요)*
+
+```sql
+SELECT 제품명, SUM(재고량) AS 재고합
+FROM 제품
+WHERE 분류 = '아이스크림'
+GROUP BY 제품명;
+```
+
+6. 마일리지 50,000 이상은 'VIP고객', 나머지는 '일반고객'으로 구분해 고객구분별 고객수·평균마일리지 *(마일리지 컬럼명은 추정)*
+
+```sql
+SELECT CASE WHEN 마일리지 >= 50000 THEN 'VIP고객' ELSE '일반고객' END AS 고객구분,
+       COUNT(*) AS 고객수,
+       AVG(마일리지) AS 평균마일리지
+FROM 고객
+GROUP BY 고객구분;
+```
+
 ## 막혔던 점 & 해결
 
 - (다음에 헷갈렸던 문제나 실수했던 쿼리가 있으면 여기에 기록)
@@ -134,3 +177,4 @@ ORDER BY 지연일수 DESC;
 
 - SQL_PBL_온라인서점_실습워크북 (Google Docs)
 - SQL_함수_PBL_온라인서점_실습워크북_Day2 (Google Docs)
+- GROUP BY/ROLLUP/집계함수 실습 워크북 (캡처, 문제 3~6)
