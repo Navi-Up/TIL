@@ -15,6 +15,8 @@ SQL을 공부하면서 배운 내용을 날짜별로 기록하는 공간입니�
 
 | 날짜 | 주제 | 링크 |
 |------|------|------|
+| 2026-09-29 | DML(INSERT·UPDATE·DELETE·ON DUPLICATE KEY UPDATE·INSERT SELECT·UPDATE 서브쿼리) | [entries/2026-09-29-DML.md](./entries/2026-09-29-DML.md) |
+| 2026-09-28 | 서브쿼리(단일행·복수행·상관·인라인 뷰·스칼라) | [entries/2026-09-28-서브쿼리.md](./entries/2026-09-28-서브쿼리.md) |
 | 2026-09-20 | JOIN 실습(INNER·LEFT·다중 테이블) | [entries/2026-09-20-JOIN실습.md](./entries/2026-09-20-JOIN실습.md) |
 | 2026-09-17 | JOIN과 ERD | [entries/2026-09-17-JOIN과ERD.md](./entries/2026-09-17-JOIN과ERD.md) |
 | 2026-09-17 | 집계 함수(COUNT·SUM·AVG·MAX·MIN·GROUP BY·HAVING) | [entries/2026-09-17-집계함수.md](./entries/2026-09-17-집계함수.md) |
