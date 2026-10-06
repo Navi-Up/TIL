@@ -16,4 +16,5 @@ LLM 기반 서비스 개발(LangChain, 메모리, OutputParser, RAG 등)을 공�
 
 | 날짜 | 주제 | 링크 |
 |------|------|------|
+| 2026-10-02 | 메모리와 대화 맥락(RunnableWithMessageHistory·session_id·trim_messages) | [entries/2026-10-02-메모리와대화맥락.md](./entries/2026-10-02-메모리와대화맥락.md) |
 | 2026-10-01 | LangChain 기초(ChatPromptTemplate·LCEL 체인)와 페르소나 챗봇 | [entries/2026-10-01-LangChain기초-페르소나챗봇.md](./entries/2026-10-01-LangChain기초-페르소나챗봇.md) |
