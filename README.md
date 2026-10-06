@@ -6,19 +6,23 @@
 
 ```
 TIL/
-└─ sql/
-   ├─ README.md      # SQL 기록 규칙 & 글 목록
-   ├─ TEMPLATE.md     # 새 글 작성 템플릿
-   └─ entries/        # 날짜별 기록 (YYYY-MM-DD-주제.md)
+├─ sql/
+│  ├─ README.md      # SQL 기록 규칙 & 글 목록
+│  ├─ TEMPLATE.md    # 새 글 작성 템플릿
+│  └─ entries/       # 날짜별 기록 (YYYY-MM-DD-주제.md)
+└─ llm/              # sql/과 같은 구성
 ```
 
 새 주제가 생기면 루트에 `주제명/` 폴더를 하나 추가하고, 위와 같은 구성(README.md, TEMPLATE.md, entries/)을 그대로 따릅니다.
+
+폴더는 수업 과목이나 라이브러리 단위가 아니라 **기술 분야** 단위로 나눕니다. (예: LangChain·메모리·OutputParser·RAG는 모두 `llm/`) 한 분야 안에서 글이 많아져 따로 볼 필요가 생기면 그때 폴더를 분리합니다.
 
 ## 주제 목록
 
 | 주제 | 폴더 | 글 개수 | 최근 업데이트 |
 |------|------|:---:|:---:|
 | SQL | [sql/](./sql/) | 6 | 2026-09-29 |
+| LLM | [llm/](./llm/) | 0 | - |
 
 각 주제 폴더의 README에 그 주제만의 기록 규칙과 전체 글 목록이 있습니다.
 
