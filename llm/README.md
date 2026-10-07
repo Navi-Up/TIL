@@ -16,6 +16,7 @@ LLM 기반 서비스 개발(LangChain, 메모리, OutputParser, RAG 등)을 공�
 
 | 날짜 | 주제 | 링크 |
 |------|------|------|
+| 2026-10-07 | RunnableParallel과 다단계 체인(RunnableLambda·RunnablePassthrough·assign) | [entries/2026-10-07-RunnableParallel과다단계체인.md](./entries/2026-10-07-RunnableParallel과다단계체인.md) |
 | 2026-10-06 | OutputParser와 Pydantic(StrOutputParser·PydanticOutputParser·5단계 패턴·batch) | [entries/2026-10-06-OutputParser와Pydantic.md](./entries/2026-10-06-OutputParser와Pydantic.md) |
 | 2026-10-06 | Gradio로 챗봇 웹 UI 만들기(Interface·ChatInterface·Blocks·메모리 체인 결합) | [entries/2026-10-06-Gradio챗봇UI.md](./entries/2026-10-06-Gradio챗봇UI.md) |
 | 2026-10-02 | 메모리와 대화 맥락(RunnableWithMessageHistory·session_id·trim_messages) | [entries/2026-10-02-메모리와대화맥락.md](./entries/2026-10-02-메모리와대화맥락.md) |
