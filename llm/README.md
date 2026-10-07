@@ -16,6 +16,7 @@ LLM 기반 서비스 개발(LangChain, 메모리, OutputParser, RAG 등)을 공�
 
 | 날짜 | 주제 | 링크 |
 |------|------|------|
+| 2026-10-07 | Pydantic 파이프라인(이력서 자동 검토·VOC 티켓 라우팅·PII 마스킹) | [entries/2026-10-07-Pydantic파이프라인.md](./entries/2026-10-07-Pydantic파이프라인.md) |
 | 2026-10-07 | RunnableParallel과 다단계 체인(RunnableLambda·RunnablePassthrough·assign) | [entries/2026-10-07-RunnableParallel과다단계체인.md](./entries/2026-10-07-RunnableParallel과다단계체인.md) |
 | 2026-10-06 | OutputParser와 Pydantic(StrOutputParser·PydanticOutputParser·5단계 패턴·batch) | [entries/2026-10-06-OutputParser와Pydantic.md](./entries/2026-10-06-OutputParser와Pydantic.md) |
 | 2026-10-06 | Gradio로 챗봇 웹 UI 만들기(Interface·ChatInterface·Blocks·메모리 체인 결합) | [entries/2026-10-06-Gradio챗봇UI.md](./entries/2026-10-06-Gradio챗봇UI.md) |
