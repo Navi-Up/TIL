@@ -16,6 +16,7 @@ LLM 기반 서비스 개발(LangChain, 메모리, OutputParser, RAG 등)을 공�
 
 | 날짜 | 주제 | 링크 |
 |------|------|------|
+| 2026-10-12 | RAG 기초와 의미 검색(Document Loader·TextSplitter·임베딩·Chroma·MMR·출처 붙은 책봇) | [entries/2026-10-12-RAG기초와의미검색.md](./entries/2026-10-12-RAG기초와의미검색.md) |
 | 2026-10-08 | Tool Calling 메커니즘(@tool·bind_tools·tool_calls·ToolMessage) | [entries/2026-10-08-ToolCalling메커니즘.md](./entries/2026-10-08-ToolCalling메커니즘.md) |
 | 2026-10-07 | Pydantic 파이프라인(이력서 자동 검토·VOC 티켓 라우팅·PII 마스킹) | [entries/2026-10-07-Pydantic파이프라인.md](./entries/2026-10-07-Pydantic파이프라인.md) |
 | 2026-10-07 | RunnableParallel과 다단계 체인(RunnableLambda·RunnablePassthrough·assign) | [entries/2026-10-07-RunnableParallel과다단계체인.md](./entries/2026-10-07-RunnableParallel과다단계체인.md) |
