@@ -16,6 +16,7 @@ LLM 기반 서비스 개발(LangChain, 메모리, OutputParser, RAG 등)을 공�
 
 | 날짜 | 주제 | 링크 |
 |------|------|------|
+| 2026-10-15 | 노동법 RAG 챗봇 개선과 평가(조문 단위 분할·MultiQueryRetriever·쟁점별 근거 선별·평가셋과 holdout·청크 크기 실험) | [entries/2026-10-15-노동법RAG챗봇개선과평가.md](./entries/2026-10-15-노동법RAG챗봇개선과평가.md) |
 | 2026-10-14 | 순차 체인으로 리뷰와 문의 처리(PromptTemplate 두 방식·RunnablePassthrough.assign 누적·6단계 체인) | [entries/2026-10-14-순차체인으로리뷰와문의처리.md](./entries/2026-10-14-순차체인으로리뷰와문의처리.md) |
 | 2026-10-12 | RAG 기초와 의미 검색(Document Loader·TextSplitter·임베딩·Chroma·MMR·출처 붙은 책봇) | [entries/2026-10-12-RAG기초와의미검색.md](./entries/2026-10-12-RAG기초와의미검색.md) |
 | 2026-10-08 | Tool Calling 메커니즘(@tool·bind_tools·tool_calls·ToolMessage) | [entries/2026-10-08-ToolCalling메커니즘.md](./entries/2026-10-08-ToolCalling메커니즘.md) |
