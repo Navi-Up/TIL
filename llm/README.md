@@ -16,6 +16,7 @@ LLM 기반 서비스 개발(LangChain, 메모리, OutputParser, RAG 등)을 공�
 
 | 날짜 | 주제 | 링크 |
 |------|------|------|
+| 2026-11-04 | PDF 종류 판별과 Unstructured 서버 파싱(PyMuPDF·스캔본 생성·UnstructuredLoader·by_title) | [entries/2026-11-04-PDF종류판별과Unstructured파싱.md](./entries/2026-11-04-PDF종류판별과Unstructured파싱.md) |
 | 2026-11-01 | spaceH 청크 크기·오버랩 실험(고정 추출 블록·근거 문구 판정·800/80 잠정 선택·자동 판정 정정) | [entries/2026-11-01-청크크기와오버랩실험.md](./entries/2026-11-01-청크크기와오버랩실험.md) |
 | 2026-11-01 | spaceH 검색·답변·권한 누출 평가(doc@k·ans@k·MRR·BM25/벡터/하이브리드 비교·채점기 버그·누출 0/674) | [entries/2026-11-01-RAG평가-검색답변권한누출.md](./entries/2026-11-01-RAG평가-검색답변권한누출.md) |
 | 2026-10-22 | 소득세법 멀티 RAG 챗봇 설계(조문 정규식 분할·세율표 비전 OCR·계산/법령/상담 3봇·LLM 라우터·LangGraph 분기) | [entries/2026-10-22-소득세법멀티RAG챗봇설계.md](./entries/2026-10-22-소득세법멀티RAG챗봇설계.md) |
