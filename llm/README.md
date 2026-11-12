@@ -16,6 +16,7 @@ LLM 기반 서비스 개발(LangChain, 메모리, OutputParser, RAG 등)을 공�
 
 | 날짜 | 주제 | 링크 |
 |------|------|------|
+| 2026-11-12 | Streamlit으로 FashionRAG 웹 앱 만들기(rerun·session_state·cache_resource·st.form·로직/화면 분리) | [entries/2026-11-12-Streamlit웹앱-FashionRAG.md](./entries/2026-11-12-Streamlit웹앱-FashionRAG.md) |
 | 2026-11-11 | CLIP 텍스트→이미지 검색 FashionRAG(OpenCLIP·Chroma ImageLoader·base64 data URL·비전 체인) | [entries/2026-11-11-CLIP이미지검색-FashionRAG.md](./entries/2026-11-11-CLIP이미지검색-FashionRAG.md) |
 | 2026-11-10 | 그래프·표까지 검색하는 멀티모달 RAG(partition_pdf hi_res·요약 검색/원본 답변·MultiVectorRetriever) | [entries/2026-11-10-멀티모달RAG-그래프와표검색.md](./entries/2026-11-10-멀티모달RAG-그래프와표검색.md) |
 | 2026-11-04 | PDF 종류 판별과 Unstructured 서버 파싱(PyMuPDF·스캔본 생성·UnstructuredLoader·by_title) | [entries/2026-11-04-PDF종류판별과Unstructured파싱.md](./entries/2026-11-04-PDF종류판별과Unstructured파싱.md) |
