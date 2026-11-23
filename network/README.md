@@ -16,4 +16,5 @@
 
 | 날짜 | 주제 | 링크 |
 |------|------|------|
+| 2026-11-23 | 소켓으로 직접 HTTP 요청 보내기와 내 네트워크 정보(DNS→connect→sendall→recv·임시 포트·사설 IP) | [entries/2026-11-23-소켓기초와직접HTTP요청.md](./entries/2026-11-23-소켓기초와직접HTTP요청.md) |
 | 2026-11-20 | ping으로 네트워크 점검 스크립트(subprocess.run·returncode·ping -c/-W) | [entries/2026-11-20-ping으로네트워크점검.md](./entries/2026-11-20-ping으로네트워크점검.md) |
