@@ -26,7 +26,7 @@ TIL/
 | SQL | [sql/](./sql/) | 7 | 2026-11-02 |
 | LLM | [llm/](./llm/) | 20 | 2026-11-12 |
 | Python | [python/](./python/) | 12 | 2026-11-19 |
-| Network | [network/](./network/) | 3 | 2026-11-24 |
+| Network | [network/](./network/) | 4 | 2026-11-24 |
 
 각 주제 폴더의 README에 그 주제만의 기록 규칙과 전체 글 목록이 있습니다.
 
