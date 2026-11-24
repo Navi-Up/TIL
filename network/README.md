@@ -16,5 +16,6 @@
 
 | 날짜 | 주제 | 링크 |
 |------|------|------|
+| 2026-11-24 | 소켓과 멀티 클라이언트 서버(TCP 서버 흐름·메시지 경계 프로토콜·스레드·Lock·timeout·채팅 서버) | [entries/2026-11-24-소켓과멀티클라이언트서버.md](./entries/2026-11-24-소켓과멀티클라이언트서버.md) |
 | 2026-11-23 | 소켓으로 직접 HTTP 요청 보내기와 내 네트워크 정보(DNS→connect→sendall→recv·임시 포트·사설 IP) | [entries/2026-11-23-소켓기초와직접HTTP요청.md](./entries/2026-11-23-소켓기초와직접HTTP요청.md) |
 | 2026-11-20 | ping으로 네트워크 점검 스크립트(subprocess.run·returncode·ping -c/-W) | [entries/2026-11-20-ping으로네트워크점검.md](./entries/2026-11-20-ping으로네트워크점검.md) |
