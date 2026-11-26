@@ -16,4 +16,5 @@
 
 | 날짜 | 주제 | 링크 |
 |------|------|------|
+| 2026-11-26 | FastAPI 라우팅과 HTTP 메서드 | [entries/2026-11-26-FastAPI라우팅과HTTP메서드.md](./entries/2026-11-26-FastAPI라우팅과HTTP메서드.md) |
 | 2026-11-25 | FastAPI 시작과 DB 모델·스키마 | [entries/2026-11-25-FastAPI시작과DB모델스키마.md](./entries/2026-11-25-FastAPI시작과DB모델스키마.md) |
