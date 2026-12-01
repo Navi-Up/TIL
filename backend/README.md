@@ -16,6 +16,7 @@
 
 | 날짜 | 주제 | 링크 |
 |------|------|------|
+| 2026-12-01 | 회원 관리 v2: 계층 분리와 APIRouter | [entries/2026-12-01-회원관리v2-계층분리와APIRouter.md](./entries/2026-12-01-회원관리v2-계층분리와APIRouter.md) |
 | 2026-11-30 | 회원 관리 v1: PyMySQL과 bcrypt | [entries/2026-11-30-회원관리v1-PyMySQL과bcrypt.md](./entries/2026-11-30-회원관리v1-PyMySQL과bcrypt.md) |
 | 2026-11-27 | Pydantic 요청 검증과 실무 과제 | [entries/2026-11-27-Pydantic요청검증과실무과제.md](./entries/2026-11-27-Pydantic요청검증과실무과제.md) |
 | 2026-11-26 | FastAPI 라우팅과 HTTP 메서드 | [entries/2026-11-26-FastAPI라우팅과HTTP메서드.md](./entries/2026-11-26-FastAPI라우팅과HTTP메서드.md) |
