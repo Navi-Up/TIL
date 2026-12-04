@@ -16,6 +16,7 @@
 
 | 날짜 | 주제 | 링크 |
 |------|------|------|
+| 2026-12-04 | 인증: Refresh Token 회전과 재사용 감지 | [entries/2026-12-04-인증-RefreshToken회전과재사용감지.md](./entries/2026-12-04-인증-RefreshToken회전과재사용감지.md) |
 | 2026-12-03 | 인증: HTTP Basic과 JWT | [entries/2026-12-03-인증-Basic과JWT.md](./entries/2026-12-03-인증-Basic과JWT.md) |
 | 2026-12-02 | 재고 관리 v1: 원자적 재고 처리 | [entries/2026-12-02-재고관리v1-원자적재고처리.md](./entries/2026-12-02-재고관리v1-원자적재고처리.md) |
 | 2026-12-02 | SQLAlchemy ORM 기초: 세션과 조회 | [entries/2026-12-02-SQLAlchemyORM기초-세션과조회.md](./entries/2026-12-02-SQLAlchemyORM기초-세션과조회.md) |
