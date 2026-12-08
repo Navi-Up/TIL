@@ -16,6 +16,7 @@
 
 | 날짜 | 주제 | 링크 |
 |------|------|------|
+| 2026-12-08 | 쓰레드와 동시성(Lock·경쟁 상태·GIL·Queue 생산자-소비자·백프레셔·ThreadPoolExecutor·FastAPI 쓰레드 풀·asyncio.Queue) | [entries/2026-12-08-쓰레드와동시성.md](./entries/2026-12-08-쓰레드와동시성.md) |
 | 2026-11-19 | 다형성으로 if/elif 없애기(OCP·NotImplementedError·ABC/abstractmethod·덕 타이핑·__str__) | [entries/2026-11-19-다형성과추상클래스.md](./entries/2026-11-19-다형성과추상클래스.md) |
 | 2026-11-19 | 상속 과제: RPG 전투 시스템(상속 계층·객체 조합·속성 상성·레벨 업·인벤토리) | [entries/2026-11-19-상속과조합으로RPG전투만들기.md](./entries/2026-11-19-상속과조합으로RPG전투만들기.md) |
 | 2026-11-18 | 접근 제어와 캡슐화(public/protected/private·이름 맹글링·getter/setter·@property) | [entries/2026-11-18-접근제어와캡슐화.md](./entries/2026-11-18-접근제어와캡슐화.md) |
