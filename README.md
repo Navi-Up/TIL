@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📚 TIL · Today I Learned
+# TIL · Today I Learned
 
 공부하면서 배운 것을 **주제별 폴더**로 나눠 **날짜별로** 기록합니다.<br/>
 실습하다 막힌 곳과 그 원인, 어떻게 풀었는지까지 남기는 게 원칙입니다.
@@ -14,7 +14,7 @@
 
 ---
 
-## 🆕 최근 글
+## 최근 글
 
 | 날짜 | 주제 | 글 |
 |:---:|:---:|---|
@@ -24,15 +24,15 @@
 | 12.03 | Backend | [인증: HTTP Basic과 JWT](./backend/entries/2026-12-03-인증-Basic과JWT.md) |
 | 12.02 | Backend | [재고 관리 v1: 원자적 재고 처리](./backend/entries/2026-12-02-재고관리v1-원자적재고처리.md) |
 
-## 🗂️ 주제
+## 주제
 
-| | 주제 | 다룬 것 | 글 | 최근 |
-|:---:|---|---|:---:|:---:|
-| ⚙️ | **[Backend](./backend/)** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) | 10 | 12.08 |
-| 🐍 | **[Python](./python/)** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) OOP · 동시성 | 13 | 12.08 |
-| 🌐 | **[Network](./network/)** | ![Socket](https://img.shields.io/badge/TCP_Socket-555555?style=flat-square) 멀티 클라이언트 서버 | 4 | 11.24 |
-| 🤖 | **[LLM](./llm/)** | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white) ![Chroma](https://img.shields.io/badge/Chroma-FF6446?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) | 20 | 11.12 |
-| 🗄️ | **[SQL](./sql/)** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) JOIN · 서브쿼리 · ERD | 7 | 11.02 |
+| 주제 | 다룬 것 | 글 | 최근 |
+|---|---|:---:|:---:|
+| **[Backend](./backend/)** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) | 10 | 12.08 |
+| **[Python](./python/)** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | 13 | 12.08 |
+| **[Network](./network/)** | ![Socket](https://img.shields.io/badge/TCP_Socket-555555?style=flat-square) | 4 | 11.24 |
+| **[LLM](./llm/)** | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white) ![Chroma](https://img.shields.io/badge/Chroma-FF6446?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) | 20 | 11.12 |
+| **[SQL](./sql/)** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) | 7 | 11.02 |
 
 ```mermaid
 pie showData title 주제별 글 수
@@ -43,7 +43,7 @@ pie showData title 주제별 글 수
     "Network" : 4
 ```
 
-## ✍️ 기록 방식
+## 기록 방식
 
 모든 글은 같은 틀을 따릅니다.
 
